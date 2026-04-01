@@ -1,0 +1,67 @@
+services:
+  mysql:
+    image: mysql:8.4.8
+    environment:
+      MYSQL_DATABASE: couponlabs
+      MYSQL_USER: couponlabs
+      MYSQL_PASSWORD: couponlabs
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3306:3306"
+    volumes:
+      - couponlabs-mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:8.6.1-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  app:
+    image: eclipse-temurin:17.0.18_8-jre
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:mysql://mysql:3306/couponlabs?serverTimezone=UTC&characterEncoding=UTF-8
+      DB_USERNAME: couponlabs
+      DB_PASSWORD: couponlabs
+      REDIS_ADDRESS: redis://redis:6379
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./.runtime/app.jar:/app/app.jar:ro
+    command:
+      - java
+      - -Xms512m
+      - -Xmx2g
+      - -jar
+      - /app/app.jar
+    ulimits:
+      nofile:
+        soft: 65535
+        hard: 65535
+
+  k6:
+    image: grafana/k6:1.6.1
+    profiles: ["load-test"]
+    environment:
+      BASE_URL: ${BASE_URL:-http://host.docker.internal:8080}
+      REQUEST_TIMEOUT: ${REQUEST_TIMEOUT:-60s}
+    volumes:
+      - ../loadTest:/scripts:ro
+    command: run /scripts/couponIssue.js
+
+volumes:
+  couponlabs-mysql:
