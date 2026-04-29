@@ -1,0 +1,154 @@
+{
+    "metrics": {
+        "http_req_waiting": {
+            "avg": 5788.382843872337,
+            "min": 0,
+            "med": 4929.124,
+            "max": 36321.783,
+            "p(90)": 9556.803600000001,
+            "p(95)": 11268.561649999994
+        },
+        "iteration_duration": {
+            "p(95)": 11608.914146,
+            "avg": 5829.86350901895,
+            "min": 20.252792,
+            "med": 4940.099833,
+            "max": 36322.637959,
+            "p(90)": 9688.107542
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 5800.092941522638,
+            "min": 20.16,
+            "med": 4934.437,
+            "max": 36321.839,
+            "p(90)": 9563.6458,
+            "p(95)": 11276.721399999999
+        },
+        "iterations": {
+            "count": 534811,
+            "rate": 848.4129310992425
+        },
+        "http_reqs": {
+            "count": 534812,
+            "rate": 848.4145174782271
+        },
+        "checks": {
+            "passes": 1067593,
+            "fails": 2030,
+            "value": 0.9981021350513218
+        },
+        "data_received": {
+            "count": 84267374,
+            "rate": 133679.99119572353
+        },
+        "http_req_blocked": {
+            "max": 9581.582,
+            "p(90)": 0.005,
+            "p(95)": 0.016,
+            "avg": 0.3501265229645404,
+            "min": 0,
+            "med": 0.002
+        },
+        "vus_max": {
+            "value": 10000,
+            "min": 10000,
+            "max": 10000
+        },
+        "data_sent": {
+            "count": 100631229,
+            "rate": 159639.26687373503
+        },
+        "vus": {
+            "value": 1731,
+            "min": 2,
+            "max": 9984
+        },
+        "http_req_duration": {
+            "p(95)": 11269.2725,
+            "avg": 5789.08515872112,
+            "min": 0,
+            "med": 4929.2015,
+            "max": 36321.839,
+            "p(90)": 9559.7842
+        },
+        "http_req_connecting": {
+            "p(95)": 0,
+            "avg": 0.30177376536053685,
+            "min": 0,
+            "med": 0,
+            "max": 1587.446,
+            "p(90)": 0
+        },
+        "http_req_receiving": {
+            "avg": 0.3759501207901328,
+            "min": 0,
+            "med": 0.038,
+            "max": 3953.803,
+            "p(90)": 0.15,
+            "p(95)": 0.345
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_sending": {
+            "p(95)": 0.068,
+            "avg": 0.3263647281661829,
+            "min": 0,
+            "med": 0.009,
+            "max": 1149.444,
+            "p(90)": 0.032
+        },
+        "http_req_failed": {
+            "passes": 1015,
+            "fails": 533797,
+            "value": 0.001897863174349117
+        }
+    },
+    "setup_data": {
+        "code": "LOAD-1784561103393",
+        "memberIdBase": 1784561103393000
+    },
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "setup": {
+                "name": "setup",
+                "path": "::setup",
+                "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+                "groups": {},
+                "checks": {
+                        "test coupon created": {
+                            "id": "6c109b6ec38d52de7ee1f2beadae88bf",
+                            "passes": 1,
+                            "fails": 0,
+                            "name": "test coupon created",
+                            "path": "::setup::test coupon created"
+                        }
+                    }
+            }
+        },
+        "checks": {
+            "coupon issued": {
+                "name": "coupon issued",
+                "path": "::coupon issued",
+                "id": "36fccec60e0080c4504d1e0cfcc1124b",
+                "passes": 533796,
+                "fails": 1015
+            },
+            "issue id returned": {
+                "name": "issue id returned",
+                "path": "::issue id returned",
+                "id": "260d51e8607b18e0a552ddb608bf5257",
+                "passes": 533796,
+                "fails": 1015
+            }
+        },
+        "name": "",
+        "path": ""
+    }
+}

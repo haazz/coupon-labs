@@ -1,0 +1,1 @@
+{"topic":"coupon-issue-requests","partitions":12,"messages":1338031,"consumerGroup":"coupon-issue-writers","consumerConcurrency":12,"finalLag":0,"dltTopic":"coupon-issue-requests-dlt","dltMessages":0,"drainSeconds":3510.42}

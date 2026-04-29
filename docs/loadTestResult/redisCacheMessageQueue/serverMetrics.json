@@ -1,0 +1,6 @@
+[
+  {"BlockIO":"18.4MB / 737kB","CPUPerc":"45.77%","Container":"coupon-labs-redis-cache-message-queue-app-1","ID":"e3970c07b3be","MemPerc":"12.58%","MemUsage":"987MiB / 7.66GiB","Name":"coupon-labs-redis-cache-message-queue-app-1","NetIO":"1.62GB / 1.93GB","PIDs":"325"},
+  {"BlockIO":"217kB / 427MB","CPUPerc":"615.17%","Container":"coupon-labs-redis-cache-message-queue-kafka-1","ID":"bd03eb2b18cf","MemPerc":"14.17%","MemUsage":"1.085GiB / 7.66GiB","Name":"coupon-labs-redis-cache-message-queue-kafka-1","NetIO":"492MB / 154MB","PIDs":"187"},
+  {"BlockIO":"67MB / 2.07GB","CPUPerc":"54.99%","Container":"coupon-labs-redis-cache-message-queue-mysql-1","ID":"c4b71335f4b0","MemPerc":"6.07%","MemUsage":"475.8MiB / 7.66GiB","Name":"coupon-labs-redis-cache-message-queue-mysql-1","NetIO":"619MB / 927MB","PIDs":"45"},
+  {"BlockIO":"573kB / 117MB","CPUPerc":"0.25%","Container":"coupon-labs-redis-cache-message-queue-redis-1","ID":"9142f97b3371","MemPerc":"0.86%","MemUsage":"67.29MiB / 7.66GiB","Name":"coupon-labs-redis-cache-message-queue-redis-1","NetIO":"282MB / 93.8MB","PIDs":"6"}
+]

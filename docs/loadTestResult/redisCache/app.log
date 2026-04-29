@@ -1,0 +1,48 @@
+app-1  | 
+app-1  |   .   ____          _            __ _ _
+app-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+app-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+app-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+app-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+app-1  |  =========|_|==============|___/=/_/_/_/
+app-1  | 
+app-1  |  :: Spring Boot ::                (v4.1.0)
+app-1  | 
+app-1  | 2026-07-20T15:24:37.778Z  INFO 1 --- [couponlabs] [           main] c.h.couponlabs.CouponlabsApplication     : Starting CouponlabsApplication v0.0.1-SNAPSHOT using Java 17.0.19 with PID 1 (/app/app.jar started by root in /)
+app-1  | 2026-07-20T15:24:37.782Z  INFO 1 --- [couponlabs] [           main] c.h.couponlabs.CouponlabsApplication     : No active profile set, falling back to 1 default profile: "default"
+app-1  | 2026-07-20T15:24:38.807Z  INFO 1 --- [couponlabs] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+app-1  | 2026-07-20T15:24:39.085Z  INFO 1 --- [couponlabs] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 266 ms. Found 2 JPA repository interfaces.
+app-1  | 2026-07-20T15:24:39.748Z  INFO 1 --- [couponlabs] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+app-1  | 2026-07-20T15:24:39.770Z  INFO 1 --- [couponlabs] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+app-1  | 2026-07-20T15:24:39.771Z  INFO 1 --- [couponlabs] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+app-1  | 2026-07-20T15:24:39.816Z  INFO 1 --- [couponlabs] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1973 ms
+app-1  | 2026-07-20T15:24:40.100Z  INFO 1 --- [couponlabs] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+app-1  | 2026-07-20T15:24:40.232Z  INFO 1 --- [couponlabs] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+app-1  | 2026-07-20T15:24:40.950Z  INFO 1 --- [couponlabs] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+app-1  | 2026-07-20T15:24:41.002Z  INFO 1 --- [couponlabs] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+app-1  | 2026-07-20T15:24:41.369Z  INFO 1 --- [couponlabs] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@75d7297d
+app-1  | 2026-07-20T15:24:41.373Z  INFO 1 --- [couponlabs] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+app-1  | 2026-07-20T15:24:41.506Z  INFO 1 --- [couponlabs] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+app-1  | 	Database JDBC URL [jdbc:mysql://mysql:3306/couponlabs?serverTimezone=UTC&characterEncoding=UTF-8]
+app-1  | 	Database driver: MySQL Connector/J
+app-1  | 	Database dialect: MySQLDialect
+app-1  | 	Database version: 8.4.10
+app-1  | 	Default catalog/schema: couponlabs/undefined
+app-1  | 	Autocommit mode: undefined/unknown
+app-1  | 	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+app-1  | 	JDBC fetch size: none
+app-1  | 	Pool: DataSourceConnectionProvider
+app-1  | 	Minimum pool size: undefined/unknown
+app-1  | 	Maximum pool size: undefined/unknown
+app-1  | 2026-07-20T15:24:42.703Z  INFO 1 --- [couponlabs] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+app-1  | 2026-07-20T15:24:42.961Z  INFO 1 --- [couponlabs] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+app-1  | 2026-07-20T15:24:43.101Z  INFO 1 --- [couponlabs] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+app-1  | 2026-07-20T15:24:43.911Z  INFO 1 --- [couponlabs] [           main] org.redisson.Version                     : Redisson 4.6.1
+app-1  | 2026-07-20T15:24:44.368Z  INFO 1 --- [couponlabs] [isson-netty-1-5] o.redisson.connection.ConnectionsHolder  : 1 connections initialized for redis/172.18.0.2:6379
+app-1  | 2026-07-20T15:24:44.444Z  INFO 1 --- [couponlabs] [sson-netty-1-20] o.redisson.connection.ConnectionsHolder  : 24 connections initialized for redis/172.18.0.2:6379
+app-1  | 2026-07-20T15:24:45.240Z  INFO 1 --- [couponlabs] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+app-1  | 2026-07-20T15:24:45.256Z  INFO 1 --- [couponlabs] [           main] c.h.couponlabs.CouponlabsApplication     : Started CouponlabsApplication in 8.137 seconds (process running for 9.001)
+app-1  | 2026-07-20T15:24:46.266Z  INFO 1 --- [couponlabs] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+app-1  | 2026-07-20T15:24:46.266Z  INFO 1 --- [couponlabs] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+app-1  | 2026-07-20T15:24:46.268Z  INFO 1 --- [couponlabs] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+app-1  | 2026-07-20T15:24:46.290Z  WARN 1 --- [couponlabs] [nio-8080-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
